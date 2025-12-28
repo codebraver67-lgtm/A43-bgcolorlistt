@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+     #bot{
+        background-color: white;
+        margin-left: 46vw;
+        padding-left: 50px;
+        padding-right: 50px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+     }
+    h1{
+        text-align: center;
+        font-size: 50px;
+    }
+    h2{
+        text-align: center;
+        font-size: 30px;
+    }
+    </style>
+</head>
+<body>
+    <h1>assignment38</h1>
+    <h2>click the button to change the bg</h2>
+    <button id="bot">bg </button>
+
+    
+    <script>
+       const bgs = ["pink", "blue", "orange","bisque","cyan","darksalmon"];
+       document.getElementById("bot").addEventListener("click", function() {
+           const randomIndex = Math.floor(Math.random() * bgs.length);
+           document.body.style.background = bgs[randomIndex];
+       });
+    </script>
+
+</body>
+</html>
